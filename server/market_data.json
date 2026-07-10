@@ -1,0 +1,31 @@
+{
+  "recommended_for_beginners": [
+    {
+      "ticker": "SPY",
+      "name": "SPDR S&P 500 ETF Trust",
+      "reason": "Broad U.S. market exposure with low effort"
+    },
+    {
+      "ticker": "VTI",
+      "name": "Vanguard Total Stock Market ETF",
+      "reason": "Very broad stock market diversification"
+    },
+    {
+      "ticker": "BND",
+      "name": "Vanguard Total Bond Market ETF",
+      "reason": "Can reduce volatility for conservative investors"
+    }
+  ],
+  "explore_individual_stocks": [
+    {
+      "ticker": "MSFT",
+      "name": "Microsoft",
+      "reason": "Large-cap technology leader"
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA",
+      "reason": "High-growth semiconductor exposure"
+    }
+  ]
+}

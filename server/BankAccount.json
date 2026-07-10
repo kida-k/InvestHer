@@ -1,0 +1,3848 @@
+{
+  "users": [
+    {
+      "user_id": "u1",
+      "name": "Maya Chen",
+      "institution": "Chase Bank",
+      "connected_at": "2026-07-01T14:32:00Z",
+      "checking": {
+        "account_id": "chk_u1",
+        "nickname": "Chase Total Checking",
+        "balance": 3184.62,
+        "currency": "USD"
+      },
+      "savings": {
+        "account_id": "sav_u1",
+        "nickname": "Chase Savings",
+        "balance": 1420.0,
+        "currency": "USD"
+      },
+      "transactions": [
+        {
+          "transaction_id": "txn_u1_0001",
+          "date": "2026-04-10",
+          "merchant": "AMC Theatres",
+          "category": "entertainment",
+          "amount": -19.76,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0164",
+          "date": "2026-04-10",
+          "merchant": "Employer Payroll",
+          "category": "income",
+          "amount": 1401.85,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0002",
+          "date": "2026-04-11",
+          "merchant": "Trader Joe's",
+          "category": "groceries",
+          "amount": -49.49,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0003",
+          "date": "2026-04-11",
+          "merchant": "Uber",
+          "category": "transportation",
+          "amount": -15.06,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0004",
+          "date": "2026-04-11",
+          "merchant": "Grubhub",
+          "category": "delivery_apps",
+          "amount": -27.37,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0005",
+          "date": "2026-04-11",
+          "merchant": "CVS Pharmacy",
+          "category": "misc",
+          "amount": -16.87,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0006",
+          "date": "2026-04-12",
+          "merchant": "Grubhub",
+          "category": "delivery_apps",
+          "amount": -22.6,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0007",
+          "date": "2026-04-12",
+          "merchant": "Local Coffee Co",
+          "category": "coffee_daily",
+          "amount": -6.49,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0008",
+          "date": "2026-04-12",
+          "merchant": "Live Nation",
+          "category": "entertainment",
+          "amount": -64.2,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0009",
+          "date": "2026-04-13",
+          "merchant": "Lyft",
+          "category": "transportation",
+          "amount": -14.64,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0010",
+          "date": "2026-04-13",
+          "merchant": "Uber Eats",
+          "category": "delivery_apps",
+          "amount": -23.11,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0011",
+          "date": "2026-04-15",
+          "merchant": "Shell Gas",
+          "category": "transportation",
+          "amount": -37.57,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0012",
+          "date": "2026-04-15",
+          "merchant": "Starbucks",
+          "category": "coffee_daily",
+          "amount": -6.49,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0013",
+          "date": "2026-04-17",
+          "merchant": "Whole Foods",
+          "category": "groceries",
+          "amount": -67.03,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0014",
+          "date": "2026-04-18",
+          "merchant": "Uber Eats",
+          "category": "delivery_apps",
+          "amount": -26.78,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0015",
+          "date": "2026-04-18",
+          "merchant": "Venmo Transfer",
+          "category": "misc",
+          "amount": -20.81,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0016",
+          "date": "2026-04-19",
+          "merchant": "Kroger",
+          "category": "groceries",
+          "amount": -51.35,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0017",
+          "date": "2026-04-19",
+          "merchant": "DoorDash",
+          "category": "delivery_apps",
+          "amount": -31.13,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0018",
+          "date": "2026-04-19",
+          "merchant": "Sephora",
+          "category": "retail_shopping",
+          "amount": -62.45,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0019",
+          "date": "2026-04-20",
+          "merchant": "Live Nation",
+          "category": "entertainment",
+          "amount": -60.55,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0020",
+          "date": "2026-04-21",
+          "merchant": "Uber Eats",
+          "category": "delivery_apps",
+          "amount": -24.83,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0021",
+          "date": "2026-04-21",
+          "merchant": "Local Coffee Co",
+          "category": "coffee_daily",
+          "amount": -5.98,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0022",
+          "date": "2026-04-22",
+          "merchant": "Trader Joe's",
+          "category": "groceries",
+          "amount": -50.3,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0023",
+          "date": "2026-04-22",
+          "merchant": "Lyft",
+          "category": "transportation",
+          "amount": -16.1,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0024",
+          "date": "2026-04-22",
+          "merchant": "Local Coffee Co",
+          "category": "coffee_daily",
+          "amount": -5.44,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0025",
+          "date": "2026-04-22",
+          "merchant": "Venmo Transfer",
+          "category": "misc",
+          "amount": -23.08,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0026",
+          "date": "2026-04-23",
+          "merchant": "AMC Theatres",
+          "category": "entertainment",
+          "amount": -15.33,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0027",
+          "date": "2026-04-23",
+          "merchant": "CVS Pharmacy",
+          "category": "misc",
+          "amount": -15.36,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0165",
+          "date": "2026-04-24",
+          "merchant": "Employer Payroll",
+          "category": "income",
+          "amount": 1601.3,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0028",
+          "date": "2026-04-25",
+          "merchant": "Target",
+          "category": "retail_shopping",
+          "amount": -42.17,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0029",
+          "date": "2026-04-26",
+          "merchant": "Trader Joe's",
+          "category": "groceries",
+          "amount": -52.79,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0030",
+          "date": "2026-04-26",
+          "merchant": "AMC Theatres",
+          "category": "entertainment",
+          "amount": -20.43,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0031",
+          "date": "2026-04-27",
+          "merchant": "Whole Foods",
+          "category": "groceries",
+          "amount": -84.87,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0032",
+          "date": "2026-04-27",
+          "merchant": "Starbucks",
+          "category": "coffee_daily",
+          "amount": -7.44,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0033",
+          "date": "2026-04-28",
+          "merchant": "Trader Joe's",
+          "category": "groceries",
+          "amount": -41.5,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0034",
+          "date": "2026-04-28",
+          "merchant": "DoorDash",
+          "category": "delivery_apps",
+          "amount": -32.92,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0035",
+          "date": "2026-04-30",
+          "merchant": "Starbucks",
+          "category": "coffee_daily",
+          "amount": -5.82,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0036",
+          "date": "2026-04-30",
+          "merchant": "CVS Pharmacy",
+          "category": "misc",
+          "amount": -14.36,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0037",
+          "date": "2026-05-01",
+          "merchant": "Parkview Apartments",
+          "category": "rent",
+          "amount": -1461.24,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0038",
+          "date": "2026-05-01",
+          "merchant": "City Power & Water",
+          "category": "utilities",
+          "amount": -83.62,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0039",
+          "date": "2026-05-01",
+          "merchant": "Comcast Internet",
+          "category": "utilities",
+          "amount": -63.46,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0040",
+          "date": "2026-05-01",
+          "merchant": "Grubhub",
+          "category": "delivery_apps",
+          "amount": -26.18,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0041",
+          "date": "2026-05-01",
+          "merchant": "Starbucks",
+          "category": "coffee_daily",
+          "amount": -7.64,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0042",
+          "date": "2026-05-02",
+          "merchant": "Trader Joe's",
+          "category": "groceries",
+          "amount": -53.48,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0043",
+          "date": "2026-05-04",
+          "merchant": "Live Nation",
+          "category": "entertainment",
+          "amount": -64.13,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0044",
+          "date": "2026-05-05",
+          "merchant": "Netflix",
+          "category": "subscriptions",
+          "amount": -15.49,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0045",
+          "date": "2026-05-05",
+          "merchant": "Spotify",
+          "category": "subscriptions",
+          "amount": -11.99,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0046",
+          "date": "2026-05-05",
+          "merchant": "Hulu",
+          "category": "subscriptions",
+          "amount": -12.99,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0047",
+          "date": "2026-05-05",
+          "merchant": "iCloud Storage",
+          "category": "subscriptions",
+          "amount": -2.99,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0048",
+          "date": "2026-05-06",
+          "merchant": "Trader Joe's",
+          "category": "groceries",
+          "amount": -45.89,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0049",
+          "date": "2026-05-06",
+          "merchant": "Starbucks",
+          "category": "coffee_daily",
+          "amount": -7.17,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0050",
+          "date": "2026-05-07",
+          "merchant": "Uber Eats",
+          "category": "delivery_apps",
+          "amount": -21.71,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0051",
+          "date": "2026-05-07",
+          "merchant": "AMC Theatres",
+          "category": "entertainment",
+          "amount": -21.67,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0052",
+          "date": "2026-05-08",
+          "merchant": "Grubhub",
+          "category": "delivery_apps",
+          "amount": -19.05,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0053",
+          "date": "2026-05-08",
+          "merchant": "Starbucks",
+          "category": "coffee_daily",
+          "amount": -6.97,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0054",
+          "date": "2026-05-08",
+          "merchant": "Live Nation",
+          "category": "entertainment",
+          "amount": -52.5,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0055",
+          "date": "2026-05-08",
+          "merchant": "CVS Pharmacy",
+          "category": "misc",
+          "amount": -12.75,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0166",
+          "date": "2026-05-08",
+          "merchant": "Employer Payroll",
+          "category": "income",
+          "amount": 1832.35,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0056",
+          "date": "2026-05-09",
+          "merchant": "Kroger",
+          "category": "groceries",
+          "amount": -56.65,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0057",
+          "date": "2026-05-09",
+          "merchant": "Venmo Transfer",
+          "category": "misc",
+          "amount": -18.08,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0058",
+          "date": "2026-05-10",
+          "merchant": "Uber",
+          "category": "transportation",
+          "amount": -12.9,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0059",
+          "date": "2026-05-10",
+          "merchant": "Starbucks",
+          "category": "coffee_daily",
+          "amount": -8.08,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0060",
+          "date": "2026-05-11",
+          "merchant": "Local Coffee Co",
+          "category": "coffee_daily",
+          "amount": -5.57,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0061",
+          "date": "2026-05-14",
+          "merchant": "Whole Foods",
+          "category": "groceries",
+          "amount": -68.16,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0062",
+          "date": "2026-05-14",
+          "merchant": "Uber",
+          "category": "transportation",
+          "amount": -12.98,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0063",
+          "date": "2026-05-14",
+          "merchant": "Grubhub",
+          "category": "delivery_apps",
+          "amount": -20.25,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0064",
+          "date": "2026-05-15",
+          "merchant": "Amazon",
+          "category": "retail_shopping",
+          "amount": -48.24,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0065",
+          "date": "2026-05-17",
+          "merchant": "Shell Gas",
+          "category": "transportation",
+          "amount": -36.78,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0066",
+          "date": "2026-05-17",
+          "merchant": "Starbucks",
+          "category": "coffee_daily",
+          "amount": -7.29,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0067",
+          "date": "2026-05-18",
+          "merchant": "Shell Gas",
+          "category": "transportation",
+          "amount": -33.64,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0068",
+          "date": "2026-05-19",
+          "merchant": "Trader Joe's",
+          "category": "groceries",
+          "amount": -41.33,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0069",
+          "date": "2026-05-19",
+          "merchant": "DoorDash",
+          "category": "delivery_apps",
+          "amount": -29.7,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0070",
+          "date": "2026-05-20",
+          "merchant": "Whole Foods",
+          "category": "groceries",
+          "amount": -66.67,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0071",
+          "date": "2026-05-20",
+          "merchant": "Uber Eats",
+          "category": "delivery_apps",
+          "amount": -23.35,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0167",
+          "date": "2026-05-22",
+          "merchant": "Employer Payroll",
+          "category": "income",
+          "amount": 1643.93,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0072",
+          "date": "2026-05-23",
+          "merchant": "Starbucks",
+          "category": "coffee_daily",
+          "amount": -6.69,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0073",
+          "date": "2026-05-24",
+          "merchant": "Sephora",
+          "category": "retail_shopping",
+          "amount": -55.26,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0074",
+          "date": "2026-05-25",
+          "merchant": "Kroger",
+          "category": "groceries",
+          "amount": -66.26,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0075",
+          "date": "2026-05-26",
+          "merchant": "Trader Joe's",
+          "category": "groceries",
+          "amount": -55.89,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0076",
+          "date": "2026-05-27",
+          "merchant": "Shell Gas",
+          "category": "transportation",
+          "amount": -37.63,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0077",
+          "date": "2026-05-27",
+          "merchant": "Local Coffee Co",
+          "category": "coffee_daily",
+          "amount": -5.14,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0078",
+          "date": "2026-05-28",
+          "merchant": "Trader Joe's",
+          "category": "groceries",
+          "amount": -49.66,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0079",
+          "date": "2026-05-28",
+          "merchant": "Zara",
+          "category": "retail_shopping",
+          "amount": -68.92,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0080",
+          "date": "2026-05-31",
+          "merchant": "Shell Gas",
+          "category": "transportation",
+          "amount": -32.32,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0081",
+          "date": "2026-05-31",
+          "merchant": "DoorDash",
+          "category": "delivery_apps",
+          "amount": -30.14,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0082",
+          "date": "2026-05-31",
+          "merchant": "Target",
+          "category": "retail_shopping",
+          "amount": -37.75,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0083",
+          "date": "2026-06-01",
+          "merchant": "Parkview Apartments",
+          "category": "rent",
+          "amount": -1460.06,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0084",
+          "date": "2026-06-01",
+          "merchant": "City Power & Water",
+          "category": "utilities",
+          "amount": -85.4,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0085",
+          "date": "2026-06-01",
+          "merchant": "Comcast Internet",
+          "category": "utilities",
+          "amount": -66.66,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0086",
+          "date": "2026-06-01",
+          "merchant": "Shell Gas",
+          "category": "transportation",
+          "amount": -47.26,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0087",
+          "date": "2026-06-01",
+          "merchant": "Uber Eats",
+          "category": "delivery_apps",
+          "amount": -24.94,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0088",
+          "date": "2026-06-01",
+          "merchant": "Starbucks",
+          "category": "coffee_daily",
+          "amount": -7.12,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0089",
+          "date": "2026-06-03",
+          "merchant": "Grubhub",
+          "category": "delivery_apps",
+          "amount": -27.45,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0090",
+          "date": "2026-06-03",
+          "merchant": "Target",
+          "category": "retail_shopping",
+          "amount": -37.63,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0091",
+          "date": "2026-06-03",
+          "merchant": "Venmo Transfer",
+          "category": "misc",
+          "amount": -19.59,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0092",
+          "date": "2026-06-04",
+          "merchant": "Kroger",
+          "category": "groceries",
+          "amount": -59.14,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0093",
+          "date": "2026-06-05",
+          "merchant": "Netflix",
+          "category": "subscriptions",
+          "amount": -15.49,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0094",
+          "date": "2026-06-05",
+          "merchant": "Spotify",
+          "category": "subscriptions",
+          "amount": -11.99,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0095",
+          "date": "2026-06-05",
+          "merchant": "Hulu",
+          "category": "subscriptions",
+          "amount": -12.99,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0096",
+          "date": "2026-06-05",
+          "merchant": "iCloud Storage",
+          "category": "subscriptions",
+          "amount": -2.99,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0168",
+          "date": "2026-06-05",
+          "merchant": "Employer Payroll",
+          "category": "income",
+          "amount": 1491.44,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0097",
+          "date": "2026-06-06",
+          "merchant": "Shell Gas",
+          "category": "transportation",
+          "amount": -41.51,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0098",
+          "date": "2026-06-06",
+          "merchant": "Venmo Transfer",
+          "category": "misc",
+          "amount": -21.54,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0099",
+          "date": "2026-06-08",
+          "merchant": "Starbucks",
+          "category": "coffee_daily",
+          "amount": -7.62,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0100",
+          "date": "2026-06-09",
+          "merchant": "Starbucks",
+          "category": "coffee_daily",
+          "amount": -10.72,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0101",
+          "date": "2026-06-10",
+          "merchant": "Whole Foods",
+          "category": "groceries",
+          "amount": -67.73,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0102",
+          "date": "2026-06-10",
+          "merchant": "DoorDash",
+          "category": "delivery_apps",
+          "amount": -30.96,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0103",
+          "date": "2026-06-11",
+          "merchant": "Starbucks",
+          "category": "coffee_daily",
+          "amount": -10.67,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0104",
+          "date": "2026-06-12",
+          "merchant": "Starbucks",
+          "category": "coffee_daily",
+          "amount": -9.68,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0105",
+          "date": "2026-06-13",
+          "merchant": "Shell Gas",
+          "category": "transportation",
+          "amount": -34.16,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0106",
+          "date": "2026-06-13",
+          "merchant": "Local Coffee Co",
+          "category": "coffee_daily",
+          "amount": -8.49,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0107",
+          "date": "2026-06-14",
+          "merchant": "Local Coffee Co",
+          "category": "coffee_daily",
+          "amount": -8.3,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0108",
+          "date": "2026-06-14",
+          "merchant": "Venmo Transfer",
+          "category": "misc",
+          "amount": -21.17,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0109",
+          "date": "2026-06-15",
+          "merchant": "AMC Theatres",
+          "category": "entertainment",
+          "amount": -17.46,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0110",
+          "date": "2026-06-16",
+          "merchant": "Trader Joe's",
+          "category": "groceries",
+          "amount": -49.43,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0111",
+          "date": "2026-06-17",
+          "merchant": "DoorDash",
+          "category": "delivery_apps",
+          "amount": -37.89,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0112",
+          "date": "2026-06-17",
+          "merchant": "Starbucks",
+          "category": "coffee_daily",
+          "amount": -8.31,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0113",
+          "date": "2026-06-19",
+          "merchant": "Trader Joe's",
+          "category": "groceries",
+          "amount": -51.99,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0114",
+          "date": "2026-06-19",
+          "merchant": "Grubhub",
+          "category": "delivery_apps",
+          "amount": -28.2,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0115",
+          "date": "2026-06-19",
+          "merchant": "Starbucks",
+          "category": "coffee_daily",
+          "amount": -7.82,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0116",
+          "date": "2026-06-19",
+          "merchant": "Live Nation",
+          "category": "entertainment",
+          "amount": -52.8,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0169",
+          "date": "2026-06-19",
+          "merchant": "Employer Payroll",
+          "category": "income",
+          "amount": 1829.16,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0117",
+          "date": "2026-06-20",
+          "merchant": "Uber Eats",
+          "category": "delivery_apps",
+          "amount": -26.69,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0118",
+          "date": "2026-06-20",
+          "merchant": "Local Coffee Co",
+          "category": "coffee_daily",
+          "amount": -7.11,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0119",
+          "date": "2026-06-21",
+          "merchant": "Trader Joe's",
+          "category": "groceries",
+          "amount": -51.84,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0120",
+          "date": "2026-06-21",
+          "merchant": "Grubhub",
+          "category": "delivery_apps",
+          "amount": -34.12,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0121",
+          "date": "2026-06-21",
+          "merchant": "Amazon",
+          "category": "retail_shopping",
+          "amount": -56.47,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0122",
+          "date": "2026-06-22",
+          "merchant": "DoorDash",
+          "category": "delivery_apps",
+          "amount": -37.19,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0123",
+          "date": "2026-06-22",
+          "merchant": "Starbucks",
+          "category": "coffee_daily",
+          "amount": -9.42,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0124",
+          "date": "2026-06-23",
+          "merchant": "Uber",
+          "category": "transportation",
+          "amount": -14.95,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0125",
+          "date": "2026-06-23",
+          "merchant": "Uber Eats",
+          "category": "delivery_apps",
+          "amount": -27.38,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0126",
+          "date": "2026-06-24",
+          "merchant": "Grubhub",
+          "category": "delivery_apps",
+          "amount": -29.18,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0127",
+          "date": "2026-06-24",
+          "merchant": "Starbucks",
+          "category": "coffee_daily",
+          "amount": -7.92,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0128",
+          "date": "2026-06-25",
+          "merchant": "Lyft",
+          "category": "transportation",
+          "amount": -15.72,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0129",
+          "date": "2026-06-25",
+          "merchant": "Zara",
+          "category": "retail_shopping",
+          "amount": -91.38,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0130",
+          "date": "2026-06-25",
+          "merchant": "Venmo Transfer",
+          "category": "misc",
+          "amount": -22.68,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0131",
+          "date": "2026-06-26",
+          "merchant": "Uber Eats",
+          "category": "delivery_apps",
+          "amount": -38.33,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0132",
+          "date": "2026-06-27",
+          "merchant": "Uber",
+          "category": "transportation",
+          "amount": -15.18,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0133",
+          "date": "2026-06-27",
+          "merchant": "Uber Eats",
+          "category": "delivery_apps",
+          "amount": -28.86,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0134",
+          "date": "2026-06-28",
+          "merchant": "Shell Gas",
+          "category": "transportation",
+          "amount": -32.49,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0135",
+          "date": "2026-06-28",
+          "merchant": "Uber Eats",
+          "category": "delivery_apps",
+          "amount": -30.7,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0136",
+          "date": "2026-06-29",
+          "merchant": "Whole Foods",
+          "category": "groceries",
+          "amount": -84.19,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0137",
+          "date": "2026-06-29",
+          "merchant": "Grubhub",
+          "category": "delivery_apps",
+          "amount": -30.24,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0138",
+          "date": "2026-06-29",
+          "merchant": "Local Coffee Co",
+          "category": "coffee_daily",
+          "amount": -7.28,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0139",
+          "date": "2026-06-30",
+          "merchant": "Amazon",
+          "category": "retail_shopping",
+          "amount": -58.24,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0140",
+          "date": "2026-07-01",
+          "merchant": "Parkview Apartments",
+          "category": "rent",
+          "amount": -1450.04,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0141",
+          "date": "2026-07-01",
+          "merchant": "City Power & Water",
+          "category": "utilities",
+          "amount": -83.66,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0142",
+          "date": "2026-07-01",
+          "merchant": "Comcast Internet",
+          "category": "utilities",
+          "amount": -64.58,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0143",
+          "date": "2026-07-01",
+          "merchant": "Grubhub",
+          "category": "delivery_apps",
+          "amount": -25.8,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0144",
+          "date": "2026-07-01",
+          "merchant": "Local Coffee Co",
+          "category": "coffee_daily",
+          "amount": -6.1,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0145",
+          "date": "2026-07-02",
+          "merchant": "Grubhub",
+          "category": "delivery_apps",
+          "amount": -27.14,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0146",
+          "date": "2026-07-02",
+          "merchant": "Starbucks",
+          "category": "coffee_daily",
+          "amount": -9.61,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0147",
+          "date": "2026-07-02",
+          "merchant": "Zara",
+          "category": "retail_shopping",
+          "amount": -81.55,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0148",
+          "date": "2026-07-03",
+          "merchant": "Local Coffee Co",
+          "category": "coffee_daily",
+          "amount": -6.89,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0149",
+          "date": "2026-07-03",
+          "merchant": "Zara",
+          "category": "retail_shopping",
+          "amount": -94.88,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0170",
+          "date": "2026-07-03",
+          "merchant": "Employer Payroll",
+          "category": "income",
+          "amount": 1501.28,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0150",
+          "date": "2026-07-04",
+          "merchant": "DoorDash",
+          "category": "delivery_apps",
+          "amount": -39.79,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0151",
+          "date": "2026-07-04",
+          "merchant": "AMC Theatres",
+          "category": "entertainment",
+          "amount": -18.01,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0152",
+          "date": "2026-07-05",
+          "merchant": "Netflix",
+          "category": "subscriptions",
+          "amount": -15.49,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0153",
+          "date": "2026-07-05",
+          "merchant": "Spotify",
+          "category": "subscriptions",
+          "amount": -11.99,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0154",
+          "date": "2026-07-05",
+          "merchant": "Hulu",
+          "category": "subscriptions",
+          "amount": -12.99,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0155",
+          "date": "2026-07-05",
+          "merchant": "iCloud Storage",
+          "category": "subscriptions",
+          "amount": -2.99,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0156",
+          "date": "2026-07-05",
+          "merchant": "Starbucks",
+          "category": "coffee_daily",
+          "amount": -8.62,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0157",
+          "date": "2026-07-05",
+          "merchant": "Zara",
+          "category": "retail_shopping",
+          "amount": -97.75,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0158",
+          "date": "2026-07-06",
+          "merchant": "Starbucks",
+          "category": "coffee_daily",
+          "amount": -7.53,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0159",
+          "date": "2026-07-07",
+          "merchant": "Trader Joe's",
+          "category": "groceries",
+          "amount": -43.14,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0160",
+          "date": "2026-07-07",
+          "merchant": "Lyft",
+          "category": "transportation",
+          "amount": -17.68,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0161",
+          "date": "2026-07-08",
+          "merchant": "Lyft",
+          "category": "transportation",
+          "amount": -18.1,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0162",
+          "date": "2026-07-08",
+          "merchant": "Uber Eats",
+          "category": "delivery_apps",
+          "amount": -31.7,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u1_0163",
+          "date": "2026-07-08",
+          "merchant": "Starbucks",
+          "category": "coffee_daily",
+          "amount": -9.68,
+          "account": "checking"
+        }
+      ]
+    },
+    {
+      "user_id": "u2",
+      "name": "Jasmine Ortiz",
+      "institution": "Bank of America",
+      "connected_at": "2026-06-15T09:10:00Z",
+      "checking": {
+        "account_id": "chk_u2",
+        "nickname": "BofA Advantage Checking",
+        "balance": 6420.18,
+        "currency": "USD"
+      },
+      "savings": {
+        "account_id": "sav_u2",
+        "nickname": "BofA Savings",
+        "balance": 5100.0,
+        "currency": "USD"
+      },
+      "transactions": [
+        {
+          "transaction_id": "txn_u2_0001",
+          "date": "2026-04-10",
+          "merchant": "DoorDash",
+          "category": "delivery_apps",
+          "amount": -31.13,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0002",
+          "date": "2026-04-10",
+          "merchant": "AMC Theatres",
+          "category": "entertainment",
+          "amount": -21.28,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0168",
+          "date": "2026-04-10",
+          "merchant": "Employer Payroll",
+          "category": "income",
+          "amount": 1788.37,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0003",
+          "date": "2026-04-11",
+          "merchant": "Trader Joe's",
+          "category": "groceries",
+          "amount": -44.13,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0004",
+          "date": "2026-04-11",
+          "merchant": "DoorDash",
+          "category": "delivery_apps",
+          "amount": -32.02,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0005",
+          "date": "2026-04-11",
+          "merchant": "Starbucks",
+          "category": "coffee_daily",
+          "amount": -8.2,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0006",
+          "date": "2026-04-12",
+          "merchant": "Whole Foods",
+          "category": "groceries",
+          "amount": -60.25,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0007",
+          "date": "2026-04-13",
+          "merchant": "Trader Joe's",
+          "category": "groceries",
+          "amount": -38.51,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0008",
+          "date": "2026-04-13",
+          "merchant": "Zara",
+          "category": "retail_shopping",
+          "amount": -77.62,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0009",
+          "date": "2026-04-14",
+          "merchant": "Shell Gas",
+          "category": "transportation",
+          "amount": -34.67,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0010",
+          "date": "2026-04-14",
+          "merchant": "Local Coffee Co",
+          "category": "coffee_daily",
+          "amount": -6.04,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0011",
+          "date": "2026-04-14",
+          "merchant": "Target",
+          "category": "retail_shopping",
+          "amount": -39.72,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0012",
+          "date": "2026-04-16",
+          "merchant": "Uber Eats",
+          "category": "delivery_apps",
+          "amount": -29.89,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0013",
+          "date": "2026-04-16",
+          "merchant": "Amazon",
+          "category": "retail_shopping",
+          "amount": -60.21,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0014",
+          "date": "2026-04-16",
+          "merchant": "Live Nation",
+          "category": "entertainment",
+          "amount": -56.95,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0015",
+          "date": "2026-04-17",
+          "merchant": "Grubhub",
+          "category": "delivery_apps",
+          "amount": -22.79,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0016",
+          "date": "2026-04-18",
+          "merchant": "Trader Joe's",
+          "category": "groceries",
+          "amount": -42.0,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0017",
+          "date": "2026-04-20",
+          "merchant": "Local Coffee Co",
+          "category": "coffee_daily",
+          "amount": -6.8,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0018",
+          "date": "2026-04-21",
+          "merchant": "CVS Pharmacy",
+          "category": "misc",
+          "amount": -15.68,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0019",
+          "date": "2026-04-22",
+          "merchant": "DoorDash",
+          "category": "delivery_apps",
+          "amount": -34.11,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0020",
+          "date": "2026-04-22",
+          "merchant": "Sephora",
+          "category": "retail_shopping",
+          "amount": -67.35,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0021",
+          "date": "2026-04-23",
+          "merchant": "Trader Joe's",
+          "category": "groceries",
+          "amount": -46.61,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0022",
+          "date": "2026-04-24",
+          "merchant": "Kroger",
+          "category": "groceries",
+          "amount": -74.9,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0023",
+          "date": "2026-04-24",
+          "merchant": "Sephora",
+          "category": "retail_shopping",
+          "amount": -76.2,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0024",
+          "date": "2026-04-24",
+          "merchant": "AMC Theatres",
+          "category": "entertainment",
+          "amount": -15.86,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0169",
+          "date": "2026-04-24",
+          "merchant": "Employer Payroll",
+          "category": "income",
+          "amount": 1440.68,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0025",
+          "date": "2026-04-25",
+          "merchant": "Whole Foods",
+          "category": "groceries",
+          "amount": -83.59,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0026",
+          "date": "2026-04-25",
+          "merchant": "Shell Gas",
+          "category": "transportation",
+          "amount": -43.2,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0027",
+          "date": "2026-04-25",
+          "merchant": "DoorDash",
+          "category": "delivery_apps",
+          "amount": -25.25,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0028",
+          "date": "2026-04-25",
+          "merchant": "Zara",
+          "category": "retail_shopping",
+          "amount": -73.83,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0029",
+          "date": "2026-04-27",
+          "merchant": "Shell Gas",
+          "category": "transportation",
+          "amount": -35.64,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0030",
+          "date": "2026-04-27",
+          "merchant": "Target",
+          "category": "retail_shopping",
+          "amount": -37.99,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0031",
+          "date": "2026-04-28",
+          "merchant": "Zara",
+          "category": "retail_shopping",
+          "amount": -91.48,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0032",
+          "date": "2026-04-28",
+          "merchant": "AMC Theatres",
+          "category": "entertainment",
+          "amount": -17.81,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0033",
+          "date": "2026-04-30",
+          "merchant": "Trader Joe's",
+          "category": "groceries",
+          "amount": -46.04,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0034",
+          "date": "2026-05-01",
+          "merchant": "Parkview Apartments",
+          "category": "rent",
+          "amount": -1413.33,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0035",
+          "date": "2026-05-01",
+          "merchant": "City Power & Water",
+          "category": "utilities",
+          "amount": -86.31,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0036",
+          "date": "2026-05-01",
+          "merchant": "Comcast Internet",
+          "category": "utilities",
+          "amount": -63.41,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0037",
+          "date": "2026-05-01",
+          "merchant": "Grubhub",
+          "category": "delivery_apps",
+          "amount": -26.1,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0038",
+          "date": "2026-05-03",
+          "merchant": "Uber Eats",
+          "category": "delivery_apps",
+          "amount": -25.16,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0039",
+          "date": "2026-05-04",
+          "merchant": "Trader Joe's",
+          "category": "groceries",
+          "amount": -43.11,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0040",
+          "date": "2026-05-04",
+          "merchant": "Amazon",
+          "category": "retail_shopping",
+          "amount": -66.53,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0041",
+          "date": "2026-05-05",
+          "merchant": "Netflix",
+          "category": "subscriptions",
+          "amount": -15.49,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0042",
+          "date": "2026-05-05",
+          "merchant": "Spotify",
+          "category": "subscriptions",
+          "amount": -11.99,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0043",
+          "date": "2026-05-05",
+          "merchant": "Hulu",
+          "category": "subscriptions",
+          "amount": -12.99,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0044",
+          "date": "2026-05-05",
+          "merchant": "iCloud Storage",
+          "category": "subscriptions",
+          "amount": -2.99,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0045",
+          "date": "2026-05-05",
+          "merchant": "Grubhub",
+          "category": "delivery_apps",
+          "amount": -23.71,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0046",
+          "date": "2026-05-06",
+          "merchant": "Kroger",
+          "category": "groceries",
+          "amount": -73.15,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0047",
+          "date": "2026-05-06",
+          "merchant": "Amazon",
+          "category": "retail_shopping",
+          "amount": -55.39,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0048",
+          "date": "2026-05-07",
+          "merchant": "Local Coffee Co",
+          "category": "coffee_daily",
+          "amount": -5.71,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0049",
+          "date": "2026-05-07",
+          "merchant": "Target",
+          "category": "retail_shopping",
+          "amount": -38.21,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0170",
+          "date": "2026-05-08",
+          "merchant": "Employer Payroll",
+          "category": "income",
+          "amount": 1495.05,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0050",
+          "date": "2026-05-09",
+          "merchant": "Amazon",
+          "category": "retail_shopping",
+          "amount": -66.39,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0051",
+          "date": "2026-05-10",
+          "merchant": "Lyft",
+          "category": "transportation",
+          "amount": -19.81,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0052",
+          "date": "2026-05-11",
+          "merchant": "Kroger",
+          "category": "groceries",
+          "amount": -63.14,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0053",
+          "date": "2026-05-11",
+          "merchant": "Shell Gas",
+          "category": "transportation",
+          "amount": -41.21,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0054",
+          "date": "2026-05-11",
+          "merchant": "Amazon",
+          "category": "retail_shopping",
+          "amount": -67.09,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0055",
+          "date": "2026-05-12",
+          "merchant": "Starbucks",
+          "category": "coffee_daily",
+          "amount": -8.42,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0056",
+          "date": "2026-05-12",
+          "merchant": "Amazon",
+          "category": "retail_shopping",
+          "amount": -59.89,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0057",
+          "date": "2026-05-13",
+          "merchant": "Live Nation",
+          "category": "entertainment",
+          "amount": -63.93,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0058",
+          "date": "2026-05-15",
+          "merchant": "Whole Foods",
+          "category": "groceries",
+          "amount": -75.44,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0059",
+          "date": "2026-05-16",
+          "merchant": "DoorDash",
+          "category": "delivery_apps",
+          "amount": -24.53,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0060",
+          "date": "2026-05-16",
+          "merchant": "AMC Theatres",
+          "category": "entertainment",
+          "amount": -22.27,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0061",
+          "date": "2026-05-17",
+          "merchant": "Kroger",
+          "category": "groceries",
+          "amount": -55.92,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0062",
+          "date": "2026-05-17",
+          "merchant": "Uber",
+          "category": "transportation",
+          "amount": -14.97,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0063",
+          "date": "2026-05-18",
+          "merchant": "Whole Foods",
+          "category": "groceries",
+          "amount": -72.86,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0064",
+          "date": "2026-05-18",
+          "merchant": "Shell Gas",
+          "category": "transportation",
+          "amount": -36.79,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0065",
+          "date": "2026-05-21",
+          "merchant": "Kroger",
+          "category": "groceries",
+          "amount": -68.57,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0066",
+          "date": "2026-05-21",
+          "merchant": "Starbucks",
+          "category": "coffee_daily",
+          "amount": -5.98,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0067",
+          "date": "2026-05-22",
+          "merchant": "Trader Joe's",
+          "category": "groceries",
+          "amount": -50.25,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0171",
+          "date": "2026-05-22",
+          "merchant": "Employer Payroll",
+          "category": "income",
+          "amount": 1401.52,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0068",
+          "date": "2026-05-23",
+          "merchant": "Venmo Transfer",
+          "category": "misc",
+          "amount": -21.44,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0069",
+          "date": "2026-05-24",
+          "merchant": "Kroger",
+          "category": "groceries",
+          "amount": -68.56,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0070",
+          "date": "2026-05-24",
+          "merchant": "Grubhub",
+          "category": "delivery_apps",
+          "amount": -21.64,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0071",
+          "date": "2026-05-24",
+          "merchant": "Starbucks",
+          "category": "coffee_daily",
+          "amount": -6.26,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0072",
+          "date": "2026-05-24",
+          "merchant": "AMC Theatres",
+          "category": "entertainment",
+          "amount": -15.33,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0073",
+          "date": "2026-05-25",
+          "merchant": "Kroger",
+          "category": "groceries",
+          "amount": -61.24,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0074",
+          "date": "2026-05-25",
+          "merchant": "AMC Theatres",
+          "category": "entertainment",
+          "amount": -21.31,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0075",
+          "date": "2026-05-25",
+          "merchant": "Venmo Transfer",
+          "category": "misc",
+          "amount": -24.79,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0076",
+          "date": "2026-05-26",
+          "merchant": "Zara",
+          "category": "retail_shopping",
+          "amount": -68.87,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0077",
+          "date": "2026-05-29",
+          "merchant": "Whole Foods",
+          "category": "groceries",
+          "amount": -76.49,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0078",
+          "date": "2026-05-30",
+          "merchant": "Uber",
+          "category": "transportation",
+          "amount": -12.35,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0079",
+          "date": "2026-05-31",
+          "merchant": "DoorDash",
+          "category": "delivery_apps",
+          "amount": -26.58,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0080",
+          "date": "2026-05-31",
+          "merchant": "Live Nation",
+          "category": "entertainment",
+          "amount": -60.62,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0081",
+          "date": "2026-06-01",
+          "merchant": "Parkview Apartments",
+          "category": "rent",
+          "amount": -1419.0,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0082",
+          "date": "2026-06-01",
+          "merchant": "City Power & Water",
+          "category": "utilities",
+          "amount": -86.3,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0083",
+          "date": "2026-06-01",
+          "merchant": "Comcast Internet",
+          "category": "utilities",
+          "amount": -63.1,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0084",
+          "date": "2026-06-01",
+          "merchant": "AMC Theatres",
+          "category": "entertainment",
+          "amount": -21.01,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0085",
+          "date": "2026-06-02",
+          "merchant": "Local Coffee Co",
+          "category": "coffee_daily",
+          "amount": -6.1,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0086",
+          "date": "2026-06-02",
+          "merchant": "Amazon",
+          "category": "retail_shopping",
+          "amount": -65.32,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0087",
+          "date": "2026-06-03",
+          "merchant": "Local Coffee Co",
+          "category": "coffee_daily",
+          "amount": -6.64,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0088",
+          "date": "2026-06-04",
+          "merchant": "Grubhub",
+          "category": "delivery_apps",
+          "amount": -22.58,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0089",
+          "date": "2026-06-05",
+          "merchant": "Netflix",
+          "category": "subscriptions",
+          "amount": -15.49,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0090",
+          "date": "2026-06-05",
+          "merchant": "Spotify",
+          "category": "subscriptions",
+          "amount": -11.99,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0091",
+          "date": "2026-06-05",
+          "merchant": "Hulu",
+          "category": "subscriptions",
+          "amount": -12.99,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0092",
+          "date": "2026-06-05",
+          "merchant": "iCloud Storage",
+          "category": "subscriptions",
+          "amount": -2.99,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0093",
+          "date": "2026-06-05",
+          "merchant": "Local Coffee Co",
+          "category": "coffee_daily",
+          "amount": -5.83,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0172",
+          "date": "2026-06-05",
+          "merchant": "Employer Payroll",
+          "category": "income",
+          "amount": 1708.09,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0094",
+          "date": "2026-06-06",
+          "merchant": "Grubhub",
+          "category": "delivery_apps",
+          "amount": -23.03,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0095",
+          "date": "2026-06-06",
+          "merchant": "Zara",
+          "category": "retail_shopping",
+          "amount": -87.26,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0096",
+          "date": "2026-06-07",
+          "merchant": "Starbucks",
+          "category": "coffee_daily",
+          "amount": -7.96,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0097",
+          "date": "2026-06-07",
+          "merchant": "Venmo Transfer",
+          "category": "misc",
+          "amount": -19.64,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0098",
+          "date": "2026-06-08",
+          "merchant": "Lyft",
+          "category": "transportation",
+          "amount": -16.56,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0099",
+          "date": "2026-06-08",
+          "merchant": "Sephora",
+          "category": "retail_shopping",
+          "amount": -65.73,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0100",
+          "date": "2026-06-09",
+          "merchant": "Sephora",
+          "category": "retail_shopping",
+          "amount": -90.78,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0101",
+          "date": "2026-06-10",
+          "merchant": "Lyft",
+          "category": "transportation",
+          "amount": -17.55,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0102",
+          "date": "2026-06-10",
+          "merchant": "Target",
+          "category": "retail_shopping",
+          "amount": -47.44,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0103",
+          "date": "2026-06-10",
+          "merchant": "CVS Pharmacy",
+          "category": "misc",
+          "amount": -15.48,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0104",
+          "date": "2026-06-11",
+          "merchant": "DoorDash",
+          "category": "delivery_apps",
+          "amount": -24.87,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0105",
+          "date": "2026-06-11",
+          "merchant": "Sephora",
+          "category": "retail_shopping",
+          "amount": -99.6,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0106",
+          "date": "2026-06-12",
+          "merchant": "Kroger",
+          "category": "groceries",
+          "amount": -73.94,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0107",
+          "date": "2026-06-13",
+          "merchant": "Uber",
+          "category": "transportation",
+          "amount": -15.24,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0108",
+          "date": "2026-06-13",
+          "merchant": "Amazon",
+          "category": "retail_shopping",
+          "amount": -88.27,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0109",
+          "date": "2026-06-13",
+          "merchant": "AMC Theatres",
+          "category": "entertainment",
+          "amount": -22.37,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0110",
+          "date": "2026-06-14",
+          "merchant": "Lyft",
+          "category": "transportation",
+          "amount": -19.22,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0111",
+          "date": "2026-06-14",
+          "merchant": "Local Coffee Co",
+          "category": "coffee_daily",
+          "amount": -4.76,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0112",
+          "date": "2026-06-14",
+          "merchant": "Zara",
+          "category": "retail_shopping",
+          "amount": -113.28,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0113",
+          "date": "2026-06-14",
+          "merchant": "Live Nation",
+          "category": "entertainment",
+          "amount": -56.38,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0114",
+          "date": "2026-06-15",
+          "merchant": "Trader Joe's",
+          "category": "groceries",
+          "amount": -46.06,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0115",
+          "date": "2026-06-15",
+          "merchant": "Zara",
+          "category": "retail_shopping",
+          "amount": -127.77,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0116",
+          "date": "2026-06-16",
+          "merchant": "Uber Eats",
+          "category": "delivery_apps",
+          "amount": -23.35,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0117",
+          "date": "2026-06-16",
+          "merchant": "Target",
+          "category": "retail_shopping",
+          "amount": -46.5,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0118",
+          "date": "2026-06-16",
+          "merchant": "AMC Theatres",
+          "category": "entertainment",
+          "amount": -21.84,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0119",
+          "date": "2026-06-16",
+          "merchant": "Venmo Transfer",
+          "category": "misc",
+          "amount": -21.7,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0120",
+          "date": "2026-06-17",
+          "merchant": "Local Coffee Co",
+          "category": "coffee_daily",
+          "amount": -5.74,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0121",
+          "date": "2026-06-17",
+          "merchant": "Target",
+          "category": "retail_shopping",
+          "amount": -48.71,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0122",
+          "date": "2026-06-17",
+          "merchant": "Venmo Transfer",
+          "category": "misc",
+          "amount": -20.91,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0123",
+          "date": "2026-06-19",
+          "merchant": "Zara",
+          "category": "retail_shopping",
+          "amount": -127.56,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0124",
+          "date": "2026-06-19",
+          "merchant": "AMC Theatres",
+          "category": "entertainment",
+          "amount": -22.35,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0125",
+          "date": "2026-06-19",
+          "merchant": "Venmo Transfer",
+          "category": "misc",
+          "amount": -22.41,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0173",
+          "date": "2026-06-19",
+          "merchant": "Employer Payroll",
+          "category": "income",
+          "amount": 1467.29,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0126",
+          "date": "2026-06-20",
+          "merchant": "Uber",
+          "category": "transportation",
+          "amount": -13.5,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0127",
+          "date": "2026-06-20",
+          "merchant": "Starbucks",
+          "category": "coffee_daily",
+          "amount": -6.5,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0128",
+          "date": "2026-06-20",
+          "merchant": "Target",
+          "category": "retail_shopping",
+          "amount": -45.18,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0129",
+          "date": "2026-06-21",
+          "merchant": "Shell Gas",
+          "category": "transportation",
+          "amount": -37.29,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0130",
+          "date": "2026-06-21",
+          "merchant": "Amazon",
+          "category": "retail_shopping",
+          "amount": -81.4,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0131",
+          "date": "2026-06-22",
+          "merchant": "Zara",
+          "category": "retail_shopping",
+          "amount": -128.23,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0132",
+          "date": "2026-06-23",
+          "merchant": "Target",
+          "category": "retail_shopping",
+          "amount": -47.21,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0133",
+          "date": "2026-06-23",
+          "merchant": "CVS Pharmacy",
+          "category": "misc",
+          "amount": -16.49,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0134",
+          "date": "2026-06-24",
+          "merchant": "Uber",
+          "category": "transportation",
+          "amount": -15.95,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0135",
+          "date": "2026-06-24",
+          "merchant": "Sephora",
+          "category": "retail_shopping",
+          "amount": -98.29,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0136",
+          "date": "2026-06-25",
+          "merchant": "Trader Joe's",
+          "category": "groceries",
+          "amount": -38.43,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0137",
+          "date": "2026-06-25",
+          "merchant": "Lyft",
+          "category": "transportation",
+          "amount": -19.62,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0138",
+          "date": "2026-06-25",
+          "merchant": "DoorDash",
+          "category": "delivery_apps",
+          "amount": -27.18,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0139",
+          "date": "2026-06-25",
+          "merchant": "Amazon",
+          "category": "retail_shopping",
+          "amount": -73.15,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0140",
+          "date": "2026-06-26",
+          "merchant": "Sephora",
+          "category": "retail_shopping",
+          "amount": -85.66,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0141",
+          "date": "2026-06-26",
+          "merchant": "CVS Pharmacy",
+          "category": "misc",
+          "amount": -16.87,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0142",
+          "date": "2026-06-28",
+          "merchant": "Grubhub",
+          "category": "delivery_apps",
+          "amount": -25.2,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0143",
+          "date": "2026-06-29",
+          "merchant": "AMC Theatres",
+          "category": "entertainment",
+          "amount": -16.01,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0144",
+          "date": "2026-06-30",
+          "merchant": "Trader Joe's",
+          "category": "groceries",
+          "amount": -47.2,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0145",
+          "date": "2026-06-30",
+          "merchant": "Sephora",
+          "category": "retail_shopping",
+          "amount": -74.57,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0146",
+          "date": "2026-07-01",
+          "merchant": "Parkview Apartments",
+          "category": "rent",
+          "amount": -1447.41,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0147",
+          "date": "2026-07-01",
+          "merchant": "City Power & Water",
+          "category": "utilities",
+          "amount": -83.09,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0148",
+          "date": "2026-07-01",
+          "merchant": "Comcast Internet",
+          "category": "utilities",
+          "amount": -66.33,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0149",
+          "date": "2026-07-01",
+          "merchant": "DoorDash",
+          "category": "delivery_apps",
+          "amount": -32.14,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0150",
+          "date": "2026-07-01",
+          "merchant": "Starbucks",
+          "category": "coffee_daily",
+          "amount": -6.82,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0151",
+          "date": "2026-07-01",
+          "merchant": "Live Nation",
+          "category": "entertainment",
+          "amount": -71.93,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0152",
+          "date": "2026-07-02",
+          "merchant": "Uber",
+          "category": "transportation",
+          "amount": -16.38,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0153",
+          "date": "2026-07-02",
+          "merchant": "Zara",
+          "category": "retail_shopping",
+          "amount": -123.39,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0154",
+          "date": "2026-07-03",
+          "merchant": "Amazon",
+          "category": "retail_shopping",
+          "amount": -85.4,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0174",
+          "date": "2026-07-03",
+          "merchant": "Employer Payroll",
+          "category": "income",
+          "amount": 1535.82,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0155",
+          "date": "2026-07-04",
+          "merchant": "Local Coffee Co",
+          "category": "coffee_daily",
+          "amount": -6.53,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0156",
+          "date": "2026-07-04",
+          "merchant": "Sephora",
+          "category": "retail_shopping",
+          "amount": -77.53,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0157",
+          "date": "2026-07-04",
+          "merchant": "Live Nation",
+          "category": "entertainment",
+          "amount": -74.43,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0158",
+          "date": "2026-07-05",
+          "merchant": "Netflix",
+          "category": "subscriptions",
+          "amount": -15.49,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0159",
+          "date": "2026-07-05",
+          "merchant": "Spotify",
+          "category": "subscriptions",
+          "amount": -11.99,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0160",
+          "date": "2026-07-05",
+          "merchant": "Hulu",
+          "category": "subscriptions",
+          "amount": -12.99,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0161",
+          "date": "2026-07-05",
+          "merchant": "iCloud Storage",
+          "category": "subscriptions",
+          "amount": -2.99,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0162",
+          "date": "2026-07-05",
+          "merchant": "Amazon",
+          "category": "retail_shopping",
+          "amount": -78.15,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0163",
+          "date": "2026-07-06",
+          "merchant": "Shell Gas",
+          "category": "transportation",
+          "amount": -45.08,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0164",
+          "date": "2026-07-06",
+          "merchant": "Sephora",
+          "category": "retail_shopping",
+          "amount": -82.61,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0165",
+          "date": "2026-07-07",
+          "merchant": "Shell Gas",
+          "category": "transportation",
+          "amount": -34.66,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0166",
+          "date": "2026-07-07",
+          "merchant": "Target",
+          "category": "retail_shopping",
+          "amount": -54.29,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u2_0167",
+          "date": "2026-07-08",
+          "merchant": "Venmo Transfer",
+          "category": "misc",
+          "amount": -24.93,
+          "account": "checking"
+        }
+      ]
+    },
+    {
+      "user_id": "u3",
+      "name": "Priya Patel",
+      "institution": "Wells Fargo",
+      "connected_at": "2026-05-28T18:47:00Z",
+      "checking": {
+        "account_id": "chk_u3",
+        "nickname": "WF Everyday Checking",
+        "balance": 1240.55,
+        "currency": "USD"
+      },
+      "savings": {
+        "account_id": "sav_u3",
+        "nickname": "WF Way2Save",
+        "balance": 380.0,
+        "currency": "USD"
+      },
+      "transactions": [
+        {
+          "transaction_id": "txn_u3_0001",
+          "date": "2026-04-10",
+          "merchant": "Trader Joe's",
+          "category": "groceries",
+          "amount": -40.99,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0002",
+          "date": "2026-04-10",
+          "merchant": "DoorDash",
+          "category": "delivery_apps",
+          "amount": -29.05,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0123",
+          "date": "2026-04-10",
+          "merchant": "Employer Payroll",
+          "category": "income",
+          "amount": 1691.12,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0003",
+          "date": "2026-04-12",
+          "merchant": "Kroger",
+          "category": "groceries",
+          "amount": -63.35,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0004",
+          "date": "2026-04-12",
+          "merchant": "Sephora",
+          "category": "retail_shopping",
+          "amount": -79.06,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0005",
+          "date": "2026-04-13",
+          "merchant": "Kroger",
+          "category": "groceries",
+          "amount": -64.25,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0006",
+          "date": "2026-04-13",
+          "merchant": "Lyft",
+          "category": "transportation",
+          "amount": -16.66,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0007",
+          "date": "2026-04-14",
+          "merchant": "Whole Foods",
+          "category": "groceries",
+          "amount": -63.9,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0008",
+          "date": "2026-04-14",
+          "merchant": "Uber",
+          "category": "transportation",
+          "amount": -15.46,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0009",
+          "date": "2026-04-16",
+          "merchant": "Lyft",
+          "category": "transportation",
+          "amount": -18.47,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0010",
+          "date": "2026-04-17",
+          "merchant": "Uber",
+          "category": "transportation",
+          "amount": -14.48,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0011",
+          "date": "2026-04-18",
+          "merchant": "Kroger",
+          "category": "groceries",
+          "amount": -68.88,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0012",
+          "date": "2026-04-18",
+          "merchant": "Local Coffee Co",
+          "category": "coffee_daily",
+          "amount": -5.93,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0013",
+          "date": "2026-04-19",
+          "merchant": "Shell Gas",
+          "category": "transportation",
+          "amount": -44.33,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0014",
+          "date": "2026-04-20",
+          "merchant": "Shell Gas",
+          "category": "transportation",
+          "amount": -45.72,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0015",
+          "date": "2026-04-21",
+          "merchant": "AMC Theatres",
+          "category": "entertainment",
+          "amount": -16.6,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0016",
+          "date": "2026-04-22",
+          "merchant": "Uber",
+          "category": "transportation",
+          "amount": -16.4,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0017",
+          "date": "2026-04-24",
+          "merchant": "Lyft",
+          "category": "transportation",
+          "amount": -15.9,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0124",
+          "date": "2026-04-24",
+          "merchant": "Employer Payroll",
+          "category": "income",
+          "amount": 1578.57,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0018",
+          "date": "2026-04-25",
+          "merchant": "Lyft",
+          "category": "transportation",
+          "amount": -19.47,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0019",
+          "date": "2026-04-26",
+          "merchant": "Kroger",
+          "category": "groceries",
+          "amount": -59.75,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0020",
+          "date": "2026-04-27",
+          "merchant": "Whole Foods",
+          "category": "groceries",
+          "amount": -86.47,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0021",
+          "date": "2026-04-28",
+          "merchant": "Zara",
+          "category": "retail_shopping",
+          "amount": -70.91,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0022",
+          "date": "2026-04-29",
+          "merchant": "Lyft",
+          "category": "transportation",
+          "amount": -16.75,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0023",
+          "date": "2026-05-01",
+          "merchant": "Parkview Apartments",
+          "category": "rent",
+          "amount": -1443.22,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0024",
+          "date": "2026-05-01",
+          "merchant": "City Power & Water",
+          "category": "utilities",
+          "amount": -82.57,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0025",
+          "date": "2026-05-01",
+          "merchant": "Comcast Internet",
+          "category": "utilities",
+          "amount": -66.15,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0026",
+          "date": "2026-05-01",
+          "merchant": "Local Coffee Co",
+          "category": "coffee_daily",
+          "amount": -4.81,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0027",
+          "date": "2026-05-02",
+          "merchant": "Whole Foods",
+          "category": "groceries",
+          "amount": -77.64,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0028",
+          "date": "2026-05-02",
+          "merchant": "Uber",
+          "category": "transportation",
+          "amount": -14.51,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0029",
+          "date": "2026-05-03",
+          "merchant": "Kroger",
+          "category": "groceries",
+          "amount": -69.95,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0030",
+          "date": "2026-05-03",
+          "merchant": "AMC Theatres",
+          "category": "entertainment",
+          "amount": -20.81,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0031",
+          "date": "2026-05-03",
+          "merchant": "CVS Pharmacy",
+          "category": "misc",
+          "amount": -15.29,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0032",
+          "date": "2026-05-04",
+          "merchant": "Kroger",
+          "category": "groceries",
+          "amount": -57.17,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0033",
+          "date": "2026-05-04",
+          "merchant": "Uber",
+          "category": "transportation",
+          "amount": -13.57,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0034",
+          "date": "2026-05-04",
+          "merchant": "Local Coffee Co",
+          "category": "coffee_daily",
+          "amount": -6.77,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0035",
+          "date": "2026-05-05",
+          "merchant": "Netflix",
+          "category": "subscriptions",
+          "amount": -15.49,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0036",
+          "date": "2026-05-05",
+          "merchant": "Spotify",
+          "category": "subscriptions",
+          "amount": -11.99,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0037",
+          "date": "2026-05-05",
+          "merchant": "Hulu",
+          "category": "subscriptions",
+          "amount": -12.99,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0038",
+          "date": "2026-05-05",
+          "merchant": "iCloud Storage",
+          "category": "subscriptions",
+          "amount": -2.99,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0039",
+          "date": "2026-05-05",
+          "merchant": "Sephora",
+          "category": "retail_shopping",
+          "amount": -80.51,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0040",
+          "date": "2026-05-07",
+          "merchant": "Kroger",
+          "category": "groceries",
+          "amount": -67.56,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0041",
+          "date": "2026-05-08",
+          "merchant": "Starbucks",
+          "category": "coffee_daily",
+          "amount": -6.23,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0042",
+          "date": "2026-05-08",
+          "merchant": "Venmo Transfer",
+          "category": "misc",
+          "amount": -18.29,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0125",
+          "date": "2026-05-08",
+          "merchant": "Employer Payroll",
+          "category": "income",
+          "amount": 1875.25,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0043",
+          "date": "2026-05-11",
+          "merchant": "Lyft",
+          "category": "transportation",
+          "amount": -18.37,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0044",
+          "date": "2026-05-12",
+          "merchant": "Kroger",
+          "category": "groceries",
+          "amount": -62.62,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0045",
+          "date": "2026-05-13",
+          "merchant": "Kroger",
+          "category": "groceries",
+          "amount": -56.65,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0046",
+          "date": "2026-05-13",
+          "merchant": "CVS Pharmacy",
+          "category": "misc",
+          "amount": -13.86,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0047",
+          "date": "2026-05-14",
+          "merchant": "Trader Joe's",
+          "category": "groceries",
+          "amount": -40.76,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0048",
+          "date": "2026-05-14",
+          "merchant": "Lyft",
+          "category": "transportation",
+          "amount": -16.14,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0049",
+          "date": "2026-05-14",
+          "merchant": "Venmo Transfer",
+          "category": "misc",
+          "amount": -19.57,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0050",
+          "date": "2026-05-16",
+          "merchant": "Kroger",
+          "category": "groceries",
+          "amount": -59.05,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0051",
+          "date": "2026-05-17",
+          "merchant": "Shell Gas",
+          "category": "transportation",
+          "amount": -44.99,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0052",
+          "date": "2026-05-18",
+          "merchant": "Uber",
+          "category": "transportation",
+          "amount": -17.4,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0053",
+          "date": "2026-05-18",
+          "merchant": "Starbucks",
+          "category": "coffee_daily",
+          "amount": -7.26,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0054",
+          "date": "2026-05-19",
+          "merchant": "Venmo Transfer",
+          "category": "misc",
+          "amount": -19.51,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0055",
+          "date": "2026-05-20",
+          "merchant": "CVS Pharmacy",
+          "category": "misc",
+          "amount": -18.14,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0056",
+          "date": "2026-05-21",
+          "merchant": "DoorDash",
+          "category": "delivery_apps",
+          "amount": -30.03,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0057",
+          "date": "2026-05-22",
+          "merchant": "Starbucks",
+          "category": "coffee_daily",
+          "amount": -7.78,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0126",
+          "date": "2026-05-22",
+          "merchant": "Employer Payroll",
+          "category": "income",
+          "amount": 1523.37,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0058",
+          "date": "2026-05-23",
+          "merchant": "Live Nation",
+          "category": "entertainment",
+          "amount": -68.02,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0059",
+          "date": "2026-05-25",
+          "merchant": "DoorDash",
+          "category": "delivery_apps",
+          "amount": -30.81,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0060",
+          "date": "2026-05-25",
+          "merchant": "Venmo Transfer",
+          "category": "misc",
+          "amount": -22.67,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0061",
+          "date": "2026-05-26",
+          "merchant": "Whole Foods",
+          "category": "groceries",
+          "amount": -61.64,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0062",
+          "date": "2026-05-27",
+          "merchant": "Kroger",
+          "category": "groceries",
+          "amount": -62.38,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0063",
+          "date": "2026-05-27",
+          "merchant": "Uber",
+          "category": "transportation",
+          "amount": -17.05,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0064",
+          "date": "2026-05-28",
+          "merchant": "Trader Joe's",
+          "category": "groceries",
+          "amount": -52.23,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0065",
+          "date": "2026-05-28",
+          "merchant": "Venmo Transfer",
+          "category": "misc",
+          "amount": -23.32,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0066",
+          "date": "2026-05-30",
+          "merchant": "DoorDash",
+          "category": "delivery_apps",
+          "amount": -25.24,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0067",
+          "date": "2026-06-01",
+          "merchant": "Parkview Apartments",
+          "category": "rent",
+          "amount": -1488.91,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0068",
+          "date": "2026-06-01",
+          "merchant": "City Power & Water",
+          "category": "utilities",
+          "amount": -86.24,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0069",
+          "date": "2026-06-01",
+          "merchant": "Comcast Internet",
+          "category": "utilities",
+          "amount": -65.43,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0070",
+          "date": "2026-06-01",
+          "merchant": "Sephora",
+          "category": "retail_shopping",
+          "amount": -66.92,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0071",
+          "date": "2026-06-02",
+          "merchant": "CVS Pharmacy",
+          "category": "misc",
+          "amount": -17.65,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0072",
+          "date": "2026-06-03",
+          "merchant": "Trader Joe's",
+          "category": "groceries",
+          "amount": -44.17,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0073",
+          "date": "2026-06-05",
+          "merchant": "Netflix",
+          "category": "subscriptions",
+          "amount": -15.49,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0074",
+          "date": "2026-06-05",
+          "merchant": "Spotify",
+          "category": "subscriptions",
+          "amount": -11.99,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0075",
+          "date": "2026-06-05",
+          "merchant": "Hulu",
+          "category": "subscriptions",
+          "amount": -12.99,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0076",
+          "date": "2026-06-05",
+          "merchant": "iCloud Storage",
+          "category": "subscriptions",
+          "amount": -2.99,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0077",
+          "date": "2026-06-05",
+          "merchant": "Target",
+          "category": "retail_shopping",
+          "amount": -43.02,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0127",
+          "date": "2026-06-05",
+          "merchant": "Employer Payroll",
+          "category": "income",
+          "amount": 1439.55,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0078",
+          "date": "2026-06-06",
+          "merchant": "Grubhub",
+          "category": "delivery_apps",
+          "amount": -25.6,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0079",
+          "date": "2026-06-07",
+          "merchant": "Venmo Transfer",
+          "category": "misc",
+          "amount": -22.6,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0080",
+          "date": "2026-06-08",
+          "merchant": "Zara",
+          "category": "retail_shopping",
+          "amount": -99.14,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0081",
+          "date": "2026-06-09",
+          "merchant": "Whole Foods",
+          "category": "groceries",
+          "amount": -81.8,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0082",
+          "date": "2026-06-11",
+          "merchant": "Uber",
+          "category": "transportation",
+          "amount": -18.06,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0083",
+          "date": "2026-06-12",
+          "merchant": "Lyft",
+          "category": "transportation",
+          "amount": -25.27,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0084",
+          "date": "2026-06-12",
+          "merchant": "AMC Theatres",
+          "category": "entertainment",
+          "amount": -20.94,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0085",
+          "date": "2026-06-13",
+          "merchant": "Kroger",
+          "category": "groceries",
+          "amount": -56.78,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0086",
+          "date": "2026-06-14",
+          "merchant": "Starbucks",
+          "category": "coffee_daily",
+          "amount": -7.26,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0087",
+          "date": "2026-06-15",
+          "merchant": "Uber",
+          "category": "transportation",
+          "amount": -15.91,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0088",
+          "date": "2026-06-15",
+          "merchant": "Starbucks",
+          "category": "coffee_daily",
+          "amount": -5.95,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0089",
+          "date": "2026-06-16",
+          "merchant": "Trader Joe's",
+          "category": "groceries",
+          "amount": -45.44,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0090",
+          "date": "2026-06-16",
+          "merchant": "Lyft",
+          "category": "transportation",
+          "amount": -19.73,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0091",
+          "date": "2026-06-17",
+          "merchant": "Uber",
+          "category": "transportation",
+          "amount": -15.72,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0092",
+          "date": "2026-06-18",
+          "merchant": "Whole Foods",
+          "category": "groceries",
+          "amount": -79.06,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0093",
+          "date": "2026-06-19",
+          "merchant": "Lyft",
+          "category": "transportation",
+          "amount": -25.35,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0094",
+          "date": "2026-06-19",
+          "merchant": "Uber Eats",
+          "category": "delivery_apps",
+          "amount": -26.8,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0128",
+          "date": "2026-06-19",
+          "merchant": "Employer Payroll",
+          "category": "income",
+          "amount": 1547.03,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0095",
+          "date": "2026-06-20",
+          "merchant": "Venmo Transfer",
+          "category": "misc",
+          "amount": -24.76,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0096",
+          "date": "2026-06-22",
+          "merchant": "Venmo Transfer",
+          "category": "misc",
+          "amount": -20.51,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0097",
+          "date": "2026-06-23",
+          "merchant": "Lyft",
+          "category": "transportation",
+          "amount": -20.51,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0098",
+          "date": "2026-06-24",
+          "merchant": "Lyft",
+          "category": "transportation",
+          "amount": -24.72,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0099",
+          "date": "2026-06-25",
+          "merchant": "Grubhub",
+          "category": "delivery_apps",
+          "amount": -25.12,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0100",
+          "date": "2026-06-26",
+          "merchant": "Kroger",
+          "category": "groceries",
+          "amount": -52.9,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0101",
+          "date": "2026-06-28",
+          "merchant": "Lyft",
+          "category": "transportation",
+          "amount": -21.66,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0102",
+          "date": "2026-06-29",
+          "merchant": "Kroger",
+          "category": "groceries",
+          "amount": -64.45,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0103",
+          "date": "2026-06-30",
+          "merchant": "Local Coffee Co",
+          "category": "coffee_daily",
+          "amount": -6.27,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0104",
+          "date": "2026-07-01",
+          "merchant": "Parkview Apartments",
+          "category": "rent",
+          "amount": -1461.07,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0105",
+          "date": "2026-07-01",
+          "merchant": "City Power & Water",
+          "category": "utilities",
+          "amount": -82.56,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0106",
+          "date": "2026-07-01",
+          "merchant": "Comcast Internet",
+          "category": "utilities",
+          "amount": -65.35,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0107",
+          "date": "2026-07-01",
+          "merchant": "Shell Gas",
+          "category": "transportation",
+          "amount": -54.14,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0108",
+          "date": "2026-07-02",
+          "merchant": "Uber",
+          "category": "transportation",
+          "amount": -20.73,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0109",
+          "date": "2026-07-02",
+          "merchant": "Starbucks",
+          "category": "coffee_daily",
+          "amount": -6.75,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0110",
+          "date": "2026-07-03",
+          "merchant": "DoorDash",
+          "category": "delivery_apps",
+          "amount": -31.4,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0111",
+          "date": "2026-07-03",
+          "merchant": "Venmo Transfer",
+          "category": "misc",
+          "amount": -21.99,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0129",
+          "date": "2026-07-03",
+          "merchant": "Employer Payroll",
+          "category": "income",
+          "amount": 1505.77,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0112",
+          "date": "2026-07-04",
+          "merchant": "Trader Joe's",
+          "category": "groceries",
+          "amount": -45.79,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0113",
+          "date": "2026-07-05",
+          "merchant": "Netflix",
+          "category": "subscriptions",
+          "amount": -15.49,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0114",
+          "date": "2026-07-05",
+          "merchant": "Spotify",
+          "category": "subscriptions",
+          "amount": -11.99,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0115",
+          "date": "2026-07-05",
+          "merchant": "Hulu",
+          "category": "subscriptions",
+          "amount": -12.99,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0116",
+          "date": "2026-07-05",
+          "merchant": "iCloud Storage",
+          "category": "subscriptions",
+          "amount": -2.99,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0117",
+          "date": "2026-07-05",
+          "merchant": "Uber",
+          "category": "transportation",
+          "amount": -17.67,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0118",
+          "date": "2026-07-05",
+          "merchant": "Starbucks",
+          "category": "coffee_daily",
+          "amount": -7.67,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0119",
+          "date": "2026-07-05",
+          "merchant": "Amazon",
+          "category": "retail_shopping",
+          "amount": -58.68,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0120",
+          "date": "2026-07-06",
+          "merchant": "Starbucks",
+          "category": "coffee_daily",
+          "amount": -7.6,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0121",
+          "date": "2026-07-07",
+          "merchant": "Uber",
+          "category": "transportation",
+          "amount": -17.65,
+          "account": "checking"
+        },
+        {
+          "transaction_id": "txn_u3_0122",
+          "date": "2026-07-08",
+          "merchant": "Shell Gas",
+          "category": "transportation",
+          "amount": -48.07,
+          "account": "checking"
+        }
+      ]
+    }
+  ]
+}

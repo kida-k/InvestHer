@@ -1,0 +1,92 @@
+{
+  "users": [
+    {
+      "user_id": "u1",
+      "connected_at": "2026-07-01T14:35:00Z",
+      "accounts": [
+        {
+          "account_id": "fid_roth_u1",
+          "account_type": "Roth IRA",
+          "nickname": "Maya's Roth IRA",
+          "cash_available": 0,
+          "total_value": 0,
+          "holdings": [],
+          "status": "active_no_holdings"
+        }
+      ]
+    },
+    {
+      "user_id": "u2",
+      "connected_at": "2026-06-15T09:15:00Z",
+      "accounts": [
+        {
+          "account_id": "fid_roth_u2",
+          "account_type": "Roth IRA",
+          "nickname": "Jasmine's Roth IRA",
+          "cash_available": 45.2,
+          "total_value": 2840.75,
+          "holdings": [
+            {
+              "ticker": "FXAIX",
+              "name": "Fidelity 500 Index Fund",
+              "shares": 12.4,
+              "avg_cost": 185.2,
+              "current_price": 198.6,
+              "value": 2462.64
+            },
+            {
+              "ticker": "FTIHX",
+              "name": "Fidelity Total International Index",
+              "shares": 25,
+              "avg_cost": 14.8,
+              "current_price": 15.13,
+              "value": 378.11
+            }
+          ],
+          "status": "active"
+        },
+        {
+          "account_id": "fid_brokerage_u2",
+          "account_type": "Individual Brokerage",
+          "nickname": "Jasmine's Brokerage",
+          "cash_available": 120,
+          "total_value": 640.3,
+          "holdings": [
+            {
+              "ticker": "GOOGL",
+              "name": "Alphabet Inc",
+              "shares": 2,
+              "avg_cost": 165,
+              "current_price": 210.15,
+              "value": 420.3
+            },
+            {
+              "ticker": "VTI",
+              "name": "Vanguard Total Stock Market ETF",
+              "shares": 0.8,
+              "avg_cost": 265,
+              "current_price": 275,
+              "value": 220
+            }
+          ],
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "user_id": "u3",
+      "connected_at": "2026-05-28T18:50:00Z",
+      "accounts": [
+        {
+          "account_id": "fid_roth_u3",
+          "account_type": "Roth IRA",
+          "nickname": "Priya's Roth IRA",
+          "cash_available": 0,
+          "total_value": 0,
+          "holdings": [],
+          "status": "active_no_holdings"
+        }
+      ]
+    }
+  ]
+}
